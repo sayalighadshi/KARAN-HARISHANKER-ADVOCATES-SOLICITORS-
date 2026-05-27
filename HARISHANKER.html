@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KARAN HARISHANKER ADVOCATES & SOLICITORS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --black:#050505;
+  --dark:#0b0b0f;
+  --card:#111118;
+  --gold:#d4af37;
+  --gold2:#facc15;
+  --white:#fff;
+  --muted:#b8b8b8;
+  --border:rgba(212,175,55,.25);
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Poppins',sans-serif;
+  background:var(--black);
+  color:var(--white);
+}
+a{text-decoration:none;color:inherit}
+section{padding:90px 8%}
+.btn{
+  display:inline-block;
+  padding:14px 32px;
+  border-radius:40px;
+  background:linear-gradient(135deg,var(--gold),var(--gold2));
+  color:#111;
+  font-weight:700;
+  transition:.3s;
+}
+.btn:hover{transform:translateY(-4px);box-shadow:0 15px 35px rgba(212,175,55,.35)}
+.title{text-align:center;margin-bottom:55px}
+.title span{color:var(--gold);font-weight:700}
+.title h2{
+  font-family:'Playfair Display',serif;
+  font-size:42px;
+  margin-top:10px;
+}
+
+/* Header */
+header{
+  position:fixed;
+  top:0;left:0;width:100%;
+  z-index:1000;
+  padding:18px 8%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:rgba(0,0,0,.75);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--border);
+}
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:28px;
+  font-weight:800;
+  color:var(--gold);
+}
+nav a{
+  margin-left:25px;
+  color:#ddd;
+  font-weight:500;
+}
+nav a:hover{color:var(--gold)}
+
+/* Hero */
+.hero{
+  min-height:100vh;
+  padding:150px 8% 80px;
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:50px;
+  align-items:center;
+  background:
+  radial-gradient(circle at top left,rgba(212,175,55,.18),transparent 35%),
+  linear-gradient(rgba(0,0,0,.82),rgba(0,0,0,.86)),
+  url("https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=1600&q=80");
+  background-size:cover;
+  background-position:center;
+}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-size:60px;
+  line-height:1.1;
+}
+.hero h1 span{color:var(--gold)}
+.hero p{
+  margin:25px 0;
+  color:#ddd;
+  font-size:17px;
+  max-width:650px;
+}
+.hero-card{
+  background:rgba(255,255,255,.08);
+  border:1px solid var(--border);
+  border-radius:25px;
+  padding:35px;
+  backdrop-filter:blur(14px);
+}
+.hero-card h3{color:var(--gold);margin-bottom:20px}
+.hero-card li{
+  list-style:none;
+  margin:15px 0;
+  color:#ddd;
+}
+.hero-card i{color:var(--gold);margin-right:10px}
+
+/* About */
+.about{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  align-items:center;
+}
+.about img{
+  width:100%;
+  border-radius:28px;
+  border:1px solid var(--border);
+}
+.about-text h2{
+  font-family:'Playfair Display',serif;
+  font-size:40px;
+  color:var(--gold);
+}
+.about-text p{
+  color:var(--muted);
+  margin:18px 0;
+  line-height:1.8;
+}
+
+/* Cards */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+.card{
+  background:linear-gradient(145deg,#121218,#070707);
+  padding:30px;
+  border-radius:22px;
+  border:1px solid var(--border);
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 18px 45px rgba(0,0,0,.5);
+}
+.card i{
+  font-size:34px;
+  color:var(--gold);
+  margin-bottom:18px;
+}
+.card h3{margin-bottom:12px;color:#fff}
+.card p{color:var(--muted);line-height:1.7}
+
+/* Why */
+.why{
+  background:#090909;
+}
+.why-list{
+  max-width:900px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:18px;
+}
+.why-item{
+  padding:18px;
+  border:1px solid var(--border);
+  border-radius:16px;
+  background:var(--card);
+}
+.why-item i{color:var(--gold);margin-right:10px}
+
+/* Contact */
+.contact{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:35px;
+}
+.info-box{
+  background:var(--card);
+  padding:35px;
+  border-radius:25px;
+  border:1px solid var(--border);
+}
+.info-box h3{color:var(--gold);margin-bottom:20px}
+.info-box p{color:#ddd;line-height:1.8}
+form{
+  background:var(--card);
+  padding:35px;
+  border-radius:25px;
+  border:1px solid var(--border);
+}
+input,textarea{
+  width:100%;
+  padding:15px;
+  margin-bottom:15px;
+  border:none;
+  border-radius:10px;
+  background:#050505;
+  color:white;
+  outline:1px solid var(--border);
+}
+textarea{height:130px}
+
+/* Footer */
+footer{
+  padding:35px 8%;
+  text-align:center;
+  background:#000;
+  border-top:1px solid var(--border);
+  color:#aaa;
+}
+
+/* WhatsApp */
+.whatsapp{
+  position:fixed;
+  right:25px;
+  bottom:25px;
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  background:#25d366;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:28px;
+  color:white;
+  z-index:999;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  nav{display:none}
+  .hero,.about,.contact{grid-template-columns:1fr}
+  .hero h1{font-size:42px}
+  section{padding:70px 6%}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KARAN HARISHANKER ADVOCATE & SOLICITORS</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#documents">Documents</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div>
+    <h1>Trusted <span>Legal Services</span> in Mumbai</h1>
+    <p>
+      Professional legal guidance for criminal matters, matrimonial disputes,
+      bail applications, divorce matters, affidavits, property documentation,
+      agreements and legal advice.
+    </p>
+    <a href="#contact" class="btn">Book Consultation</a>
+  </div>
+
+  <div class="hero-card">
+    <h3>Our Major Services</h3>
+    <ul>
+      <li><i class="fa-solid fa-scale-balanced"></i> Criminal Matters</li>
+      <li><i class="fa-solid fa-users"></i> Matrimonial Matters</li>
+      <li><i class="fa-solid fa-file-signature"></i> Cheque Bounce Cases</li>
+      <li><i class="fa-solid fa-gavel"></i> Bail Applications</li>
+      <li><i class="fa-solid fa-house"></i> Property Documentation</li>
+    </ul>
+  </div>
+</section>
+
+<section id="about">
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?auto=format&fit=crop&w=900&q=80" alt="Law Office">
+    <div class="about-text">
+      <h2>About Us</h2>
+      <p>
+        At Elite Law Firm, we believe every legal challenge deserves a strategic,
+        thoughtful and result-oriented approach. Our firm provides accessible,
+        ethical and high-quality legal services.
+      </p>
+      <p>
+        We guide clients with professionalism, confidentiality and clear legal
+        advice. Whether you need court representation, documentation or legal
+        consultation, we help you move forward with confidence.
+      </p>
+      <a href="#services" class="btn">View Services</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="title">
+    <span>Practice Areas</span>
+    <h2>Our Legal Services</h2>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <i class="fa-solid fa-handcuffs"></i>
+      <h3>Criminal Matters</h3>
+      <p>Strong representation for criminal cases, ensuring protection of client rights.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-people-roof"></i>
+      <h3>Matrimonial Matters</h3>
+      <p>Legal assistance for family disputes, domestic issues and matrimonial matters.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-money-check"></i>
+      <h3>Negotiable Instrument Act</h3>
+      <p>Legal support for cheque bounce cases under Section 138 and recovery proceedings.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-shield-halved"></i>
+      <h3>Anticipatory Bail Application</h3>
+      <p>Preparation and filing of anticipatory bail applications before arrest.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-gavel"></i>
+      <h3>Bail Application</h3>
+      <p>Assistance for regular bail applications and court representation.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-heart-crack"></i>
+      <h3>Divorce Matters</h3>
+      <p>Guidance for mutual divorce, contested divorce, maintenance and custody matters.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-file-lines"></i>
+      <h3>Affidavits</h3>
+      <p>Drafting and notarization of affidavits for legal and official purposes.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-comments"></i>
+      <h3>Legal Advice</h3>
+      <p>Practical legal consultation for criminal, civil, family and property matters.</p>
+    </div>
+  </div>
+</section>
+
+<section id="documents">
+  <div class="title">
+    <span>Property & Documentation</span>
+    <h2>Documentation Services</h2>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <i class="fa-solid fa-file-contract"></i>
+      <h3>Power of Attorney</h3>
+      <p>Drafting of General and Special Power of Attorney documents.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-gift"></i>
+      <h3>Gift Deed</h3>
+      <p>Preparation and registration support for legal property transfer.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-house-chimney"></i>
+      <h3>Sale Deed</h3>
+      <p>End-to-end assistance in drafting and registering sale deeds.</p>
+    </div>
+
+    <div class="card">
+      <i class="fa-solid fa-pen-nib"></i>
+      <h3>Agreement</h3>
+      <p>Lease agreements, partnership deeds, contracts and customized legal documents.</p>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="title">
+    <span>Why Choose Us</span>
+    <h2>Professional Legal Support</h2>
+  </div>
+
+  <div class="why-list">
+    <div class="why-item"><i class="fa-solid fa-check"></i> Experienced legal professionals</div>
+    <div class="why-item"><i class="fa-solid fa-check"></i> Confidential and transparent service</div>
+    <div class="why-item"><i class="fa-solid fa-check"></i> Personalized client attention</div>
+    <div class="why-item"><i class="fa-solid fa-check"></i> Practical legal advice</div>
+    <div class="why-item"><i class="fa-solid fa-check"></i> Professional case handling</div>
+    <div class="why-item"><i class="fa-solid fa-check"></i> Client-friendly consultation</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="title">
+    <span>Contact Us</span>
+    <h2>Book Your Consultation</h2>
+  </div>
+
+  <div class="contact">
+    <div class="info-box">
+      <h3>Office Address</h3>
+      <p>
+        <strong>Office No. 2</strong><br>
+        Indira Nagar SRA CHS Ltd.<br>
+        Anant Kanekar Marg, Near MSEB<br>
+        Bandra East, Mumbai – 400051
+      </p>
+      <br>
+      <p><i class="fa-solid fa-location-dot"></i> Mumbai, Maharashtra</p>
+      <p><i class="fa-solid fa-clock"></i> Monday - Saturday</p>
+      <p><i class="fa-solid fa-phone"></i> Add Your Phone Number</p>
+      <p><i class="fa-solid fa-envelope"></i> Add Your Email Address</p>
+    </div>
+
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="text" placeholder="Your Phone Number" required>
+      <textarea placeholder="Write your legal query"></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Elite Law Firm. All Rights Reserved.</p>
+</footer>
+
+<a href="https://wa.me/919999999999" class="whatsapp" target="_blank">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
